@@ -1,0 +1,11 @@
+subject,body,label
+"Invoice overdue","Please settle invoice #12345 within 7 days.","billing"
+"Refund request","I'd like a refund for order A00023 due to defects.","billing"
+"Password reset","I forgot my password and cannot login.","support"
+"App crash","The mobile app crashes when I click checkout.","tech"
+"Payroll issue","My paycheck is missing hours from last week.","hr"
+"Benefits question","How do I enroll in health benefits?","hr"
+"Shipping delay","Where is my package? Tracking seems stuck.","support"
+"Integration help","Need assistance integrating with your API.","tech"
+"Billing address update","Please change the billing address on my account.","billing"
+"Career application","I applied for the Data Scientist role and have a question.","hr"
